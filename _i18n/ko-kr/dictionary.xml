@@ -412,4 +412,8 @@
   <block id="428497b30d56e595e7b8a586873571fc" category="list-text"><block ref="e32d3e545f4ee67e40af7936e4051a3e" prefix=" " category="inline-code"></block>를 사용하거나 <block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> 파일을 사용하여 최신 ONTAP 패치 릴리스 버전을 자동으로 선택하는 기능을 제공합니다.</block>
   <block id="56d532fa14adf0150f0553c398ba85a1" category="list-text">지원되는 ONTAP HotFix 업그레이드 버전이 이제 보고서에 표시됩니다.</block>
   <block id="b8c3d27a6b7a61bca4f7cf2ed9d3bdcd" category="list-text">UHC는 이제 <block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block> 매개변수를 사용하거나 <block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> 파일에서 권장 ONTAP 버전을 자동으로 선택하는 기능을 지원합니다.</block>
+  <block id="d02493941160acc73e12773f810e6b13" category="section-title">2026년 11월 19일</block>
+  <block id="a80c4b609d83b206bc9be17575c1ce85" category="paragraph">이번 업데이트는 CVE 세부 정보를 포함한 HTML 보고서를 개선하고 성능을 크게 향상시킵니다.</block>
+  <block id="9e21447338c663ba6a8f107a6db2e8a5" category="list-text">이제 HTML 보고서에는 각 CVE에 대한 권장 버전과 심각도가 표시됩니다.</block>
+  <block id="6be5d7a0eb5b4022c1b6443c38d7004c" category="list-text">성능 향상으로 UHC의 메모리, 저장 공간 및 실행 시간 소모량이 크게 줄었습니다.</block>
 </blocks>
